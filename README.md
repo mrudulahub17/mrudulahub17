@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I am Mandali Mrudula Sai
+*Computer Science and Engineering Student
 
-<!--
-**mrudulahub17/mrudulahub17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔭 Current project: *Machine learning based Buyer Segmentation and Investment Profiling for Real Estate Market Intelligence
 
-Here are some ideas to get you started:
+🌱 Learning: Data Science , Python , AI 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 Portfolio/LinkedIn:   / www.linkedin.com/inmandali-mrudula-sai-a3474438a
+
+## Tech
+
+Python HTML , GitHub Actions
+
+## Projects (Pinned below)
+1. Machine learning based Buyer Segmentation and Investment Profiling for Real Estate Market Intelligence
+2. Care Transition Efficiency & Placement Outcome Analytics
+
+
