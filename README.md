@@ -9,7 +9,7 @@
 
 ## Tech
 
-Python HTML , GitHub Actions
+Python , HTML , GitHub Actions
 
 ## Projects (Pinned below)
 1. Machine learning based Buyer Segmentation and Investment Profiling for Real Estate Market Intelligence
